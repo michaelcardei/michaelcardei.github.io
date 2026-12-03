@@ -371,6 +371,18 @@ ul.task-list input[type="checkbox"] {
 .social {
   text-align: center;
 
+  a .alphaxiv-icon {
+    width: 1em;
+    height: 1em;
+    object-fit: contain;
+    vertical-align: -0.125em;
+    transition: opacity 0.2s ease-in-out;
+  }
+
+  a:hover .alphaxiv-icon {
+    opacity: 0.7;
+  }
+
   .contact-icons {
     font-size: 4rem;
 
